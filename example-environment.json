@@ -1,0 +1,20 @@
+{
+  "name": "Jira-Environment-Example",
+  "values": [
+    {
+      "key": "basic_url",
+      "value": "https://YOUR_DOMAIN.atlassian.net",
+      "enabled": true
+    },
+    {
+      "key": "jira_token",
+      "value": "YOUR_API_TOKEN",
+      "enabled": true
+    },
+    {
+      "key": "Username_jira",
+      "value": "YOUR_EMAIL@example.com",
+      "enabled": true
+    }
+  ]
+}
