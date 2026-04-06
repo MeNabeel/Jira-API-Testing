@@ -46,11 +46,9 @@ This project contains comprehensive **API testing** for **Jira Software Cloud RE
 
 ## 👥 Team Members
 
-| Name | Registration Number | Role |
+| Name  | Role |
 |------|-------------------|------|
-| **Nabeel Ijaz** | L1F22BSSE0286 | API Testing, Documentation |
-| **Intisar Amjad** | L1S23BSSE0058 | Test Scripts, Validation |
-| **Mutiullah** | L1F22BSSE0280 | Environment Setup, Reporting |
+| **Nabeel Ijaz** | API Testing, Documentation |
 
 ---
 
@@ -103,7 +101,7 @@ text
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-username/jira-api-testing.git
+git clone https://github.com/MeNabeel/jira-api-testing.git
 cd jira-api-testing
 Step 2: Import to Postman
 Open Postman
